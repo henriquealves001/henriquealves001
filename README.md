@@ -22,7 +22,7 @@
 Me chamo Henrique Alves, tenho 21 anos e sou natural de São Paulo. Concluí o ensino médio no Colegio da Policia Militar de Itabuna na Bahia. Atualmente, estou cursando Sistemas da Informação no IFBA de itapetinga. Sou bastante curioso em tecnologia e quero aprender cada vez mais.
 
 - 🎓 **Formação:** Sistemas de Informação — IFBA, Itapetinga
-- 📍 **De:** São Paulo · **Morando / estudando em:** Itabuna–Itapetinga, Bahia
+- 📍 **De:** São Paulo · **Morando / estudando em:** Itapetinga, Bahia
 - 💻 **Foco agora:** o EstudaMente, meu app de rotina e recuperação de estudos
 - 🐾 **Mascote:** o Kitty, o gatinho da logo
 
