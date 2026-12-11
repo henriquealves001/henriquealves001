@@ -30,8 +30,8 @@ Me chamo Henrique Alves, tenho 21 anos e sou natural de São Paulo. Concluí o e
 
 | Projeto | O que é |
 | --- | --- |
-| [**EstudaMente**](https://github.com/henriquealves001/rotina-mobile) | App de rotina e recuperação de estudos — o Kitty é a cara dele |
-| [**estudamente-studio**](https://github.com/henriquealves001/estudamente-studio) | Site do EstudaMente |
+| [**EstudaMente**] | App de rotina e recuperação de estudos — o Kitty é a cara dele |
+| [**estudamente-studio**] | Site do EstudaMente |
 
 
 <!-- Manutenção 10/12/2026: publicação do GIF ausente em assets/kitty-cafe-banner.gif; troca da instância de estatísticas após HTTP 503. GIF validado: 1200x400, 96 frames, loop de 8 s, rosto estável. Novos cartões: HTTP 200 e SVG válido. Texto pessoal preservado. Sem scripts de testes ou check:security no repositório; revisão de conteúdo, links e arquivos realizada antes do envio. -->
