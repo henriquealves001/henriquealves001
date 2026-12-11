@@ -1,27 +1,52 @@
+<div align="center">
 
+![Kitty — EstudaMente, com café](assets/kitty-cafe-banner.gif)
 
-# 👩🏻‍💻 Henrique Alves
+# Henrique Alves
 
-<p align="center"><img src="https://aniyuki.com/wp-content/uploads/2023/09/aniyuki-gojo-satoru-gif-23.gif"></p>
+**`aluno de Sistemas de Informação · construindo o EstudaMente`**
 
-**`aluno de sistemas da informação`**
+<a href="https://github.com/henriquealves001">
+  <img alt="Total de estrelas" title="Total de estrelas GitHub" src="https://custom-icon-badges.demolab.com/github/stars/henriquealves001?color=A855F7&amp;style=for-the-badge&amp;labelColor=1E1B2E&amp;logo=star&amp;label=estrelas" />
+</a>
+<a href="https://github.com/henriquealves001?tab=followers">
+  <img alt="Seguidores" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/henriquealves001?color=7C3AED&amp;labelColor=1E1B2E&amp;style=for-the-badge&amp;logo=github&amp;label=Seguidores&amp;logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## Sobre mim
 
 Me chamo Henrique Alves, tenho 21 anos e sou natural de São Paulo. Concluí o ensino médio no Colegio da Policia Militar de Itabuna na Bahia. Atualmente, estou cursando Sistemas da Informação no IFBA de itapetinga. Sou bastante curioso em tecnologia e quero aprender cada vez mais.
 
-   <a href="https://github.com/henriquealves001">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/henriquealves001?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/henriquealves001?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/henriquealves001?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
+- 🎓 **Formação:** Sistemas de Informação — IFBA, Itapetinga
+- 📍 **De:** São Paulo · **Morando / estudando em:** Itabuna–Itapetinga, Bahia
+- 💻 **Foco agora:** o EstudaMente, meu app de rotina e recuperação de estudos
+- 🐾 **Mascote:** o Kitty, o gatinho da logo
+
+## Em destaque
+
+| Projeto | O que é |
+| --- | --- |
+| [**EstudaMente**](https://github.com/henriquealves001/rotina-mobile) | App de rotina e recuperação de estudos — o Kitty é a cara dele |
+| [**estudamente-studio**](https://github.com/henriquealves001/estudamente-studio) | Site do EstudaMente |
+
+## GitHub em números
+
+<div align="center">
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=henriquealves001&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=050508&title_color=A855F7&icon_color=C084FC&text_color=EDE9FE)
+
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=henriquealves001&layout=compact&theme=midnight-purple&hide_border=true&bg_color=050508&title_color=A855F7&text_color=EDE9FE)
+
+</div>
 
 ---
+
+<div align="center">
+
+<sub>deep · futuristic · café, código e o Kitty — sempre em movimento 🐾☕</sub>
+
+</div>
