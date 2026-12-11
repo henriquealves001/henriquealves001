@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-labelledby="title desc">
+<title id="title">Atividade oficial no GitHub: 2.160 contribuições no último ano</title>
+<desc id="desc">Total exibido no perfil público do GitHub, consultado em 10/12/2026. Contribuições não são sinônimo de commits. Inclui a atividade privada que o GitHub contabiliza publicamente. Esta imagem é um retrato da consulta, não um contador em tempo real.</desc>
+<rect width="720" height="220" rx="16" fill="#0d0b14"/>
+<rect x=".5" y=".5" width="719" height="219" rx="16" fill="none" stroke="#38214f"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="30" y="43" fill="#c084fc" font-size="20" font-weight="600">Atividade no GitHub</text>
+<text x="30" y="108" fill="#f3e8ff" font-size="48" font-weight="700">2.160</text>
+<text x="30" y="139" fill="#e9d5ff" font-size="17">contribuições no último ano</text>
+<text x="30" y="177" fill="#b4a4c7" font-size="13">Fonte: perfil público oficial · Consulta: 10/12/2026</text>
+<text x="30" y="199" fill="#b4a4c7" font-size="12">Retrato da consulta · Clique para ver a atividade atualizada</text>
+</g></svg>

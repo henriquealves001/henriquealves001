@@ -37,11 +37,11 @@ Me chamo Henrique Alves, tenho 21 anos e sou natural de São Paulo. Concluí o e
 
 <div align="center">
 
-![Estatísticas do GitHub](https://github-readme-stats-fast.vercel.app/api?username=henriquealves001&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=050508&title_color=A855F7&icon_color=C084FC&text_color=EDE9FE)
-
-![Linguagens mais usadas](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=henriquealves001&layout=compact&theme=midnight-purple&hide_border=true&bg_color=050508&title_color=A855F7&text_color=EDE9FE)
+[![Atividade oficial do GitHub](assets/github-activity.svg)](https://github.com/henriquealves001?tab=overview#js-contribution-activity-description)
 
 </div>
+
+O total acima é um retrato do gráfico oficial consultado em **10/12/2026**. São **contribuições**, incluindo a atividade privada contabilizada publicamente pelo GitHub, e não um total de commits. [Veja o gráfico e os números atuais no perfil](https://github.com/henriquealves001?tab=overview#js-contribution-activity-description).
 
 ---
 
@@ -52,3 +52,5 @@ Me chamo Henrique Alves, tenho 21 anos e sou natural de São Paulo. Concluí o e
 </div>
 
 <!-- Manutenção 10/12/2026: publicação do GIF ausente em assets/kitty-cafe-banner.gif; troca da instância de estatísticas após HTTP 503. GIF validado: 1200x400, 96 frames, loop de 8 s, rosto estável. Novos cartões: HTTP 200 e SVG válido. Texto pessoal preservado. Sem scripts de testes ou check:security no repositório; revisão de conteúdo, links e arquivos realizada antes do envio. -->
+
+<!-- Correção 10/12/2026: removidos os cartões de terceiros com recorte público incompleto e classificação C. Total de contribuições confirmado no navegador no gráfico oficial do perfil público; SVG validado como XML, sem scripts ou referências externas. Retrato datado e link para fonte atual. Banner e apresentação pessoal preservados. Repositório sem scripts de teste ou check:security; revisão manual de conteúdo e segurança aprovada. -->
